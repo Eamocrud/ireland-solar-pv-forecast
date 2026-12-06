@@ -5,7 +5,7 @@ title: "Near-term Solar PV Production Forecasting for Irish Households: An Open-
 authors:
   - family-names: Crudge
     given-names: Eamonn
-version: v1.0-submission
+version: v1.1-examination
 date-released: 2026-12-06
 license: MIT
 repository-code: "https://github.com/Eamocrud/ireland-solar-pv-forecast"

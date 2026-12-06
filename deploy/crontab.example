@@ -1,0 +1,7 @@
+# Example schedule (UTC). Replace /path/to/app with the folder holding docker-compose.yml and /path/to/archive with an empty folder for the archive.
+PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+
+# 05:30 national map (also stores the 90 map points in the archive)
+30 5 * * * cd /path/to/app && docker compose run --rm -e MAP_ARCHIVE_DIR=/app/archive/map_points -v /path/to/archive:/app/archive raster
+# 05:45 archive of the raw forecasts and observation files
+45 5 * * * cd /path/to/app && docker compose run --rm -v /path/to/archive:/app/archive -v /path/to/app/archive_forecasts.py:/app/archive_forecasts.py raster python3 archive_forecasts.py

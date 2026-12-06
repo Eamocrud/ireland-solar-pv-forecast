@@ -4,7 +4,7 @@
 # https://en.wikipedia.org/wiki/List_of_Eircode_routing_areas_in_Ireland).
 #
 # Coordinates are approximate town-centre positions, not precise Eircode
-# unit-identifier locations (those aren't open data -- see chat discussion).
+# unit-identifier locations (those are not open data).
 # That's fine for this use case: forecasts are already based on the nearest
 # NWP grid point, which is coarser than town-centre precision anyway.
 #

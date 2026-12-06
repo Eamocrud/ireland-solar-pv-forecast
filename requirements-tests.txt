@@ -1,0 +1,16 @@
+# Pinned requirements for running the tests and the evaluation scripts (union of backend/requirements.txt and raster/requirements.txt;
+# where the two differ the higher version is used). Python 3.11 was used in the container images.
+-r backend/requirements.txt
+contourpy==1.3.3
+cycler==0.12.1
+fonttools==4.66.1
+geopandas==1.1.4
+kiwisolver==1.5.1
+matplotlib==3.11.2
+pillow==12.3.0
+pyogrio==0.13.0
+pyparsing==3.3.3
+pyproj==3.7.2
+PyKrige==1.7.3
+shapely==2.1.2
+pytest==9.0.3

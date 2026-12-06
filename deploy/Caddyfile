@@ -1,0 +1,3 @@
+pvforecasting.ie {
+    reverse_proxy localhost:8501
+}

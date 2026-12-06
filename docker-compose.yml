@@ -1,0 +1,29 @@
+services:
+  backend:
+    build: ./backend
+    ports:
+      - "127.0.0.1:8000:8000"
+    restart: unless-stopped
+
+  frontend:
+    build: ./frontend
+    ports:
+      - "127.0.0.1:8501:8501"
+    environment:
+      - API_BASE=http://backend:8000
+    volumes:
+      - raster-output:/app/output:ro
+    depends_on:
+      - backend
+    restart: unless-stopped
+
+  raster:
+    build: ./raster
+    volumes:
+      - raster-output:/app/output
+    environment:
+      - OUTPUT_PATH=/app/output/ireland_ghi_map.png
+    restart: "no"
+
+volumes:
+  raster-output:
